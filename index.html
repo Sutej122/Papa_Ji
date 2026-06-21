@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <title>Gratitude - Prashant Agarwal</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Montserrat:wght@300;400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="background-ambient"></div>
+
+    <audio id="bg-music" src="music/papa-meri-jaan.mp3" loop preload="auto"></audio>
+
+    <div class="swiper mySwiper">
+        <div class="swiper-wrapper">
+            
+           <!-- PAGE 1: Title Card (No Image) -->
+<div class="swiper-slide">
+    <div class="content full-text">
+        <div class="text-box">
+            <h1>Mere Papa Ke Liye</h1>
+            <div class="gold-line"></div>
+            <p class="subtitle">Papa Ji</p>
+            <span class="expand-hint">Tap to enlarge</span>
+        </div>
+    </div>
+</div>
+
+            <div class="swiper-slide">
+                <div class="card-image-wrapper">
+                    <img src="WhatsApp Image 2026-06-21 at 4.21.01 PM (1).jpeg" alt="The Foundation">
+                </div>
+                <div class="content">
+                    <div class="text-box">
+                        <h2>Sabse Badi Taaqat.</h2>
+                        <p>Jab mujhe duniya ki samajh nahi thi, tab se aap mera sabse bada support rahe ho. Aap humari family ki sabse badi taaqat aur anchor ho.</p>
+                        <span class="expand-hint">Tap to enlarge</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="swiper-slide">
+                <div class="card-image-wrapper">
+                    <img src="WhatsApp Image 2026-06-21 at 4.21.02 PM (1).jpeg" alt="Learning to Ride">
+                </div>
+                <div class="content">
+                    <div class="text-box">
+                        <h2>Har Kadam Par Saath.</h2>
+                        <p>Cycle chalana sikhne se lekar life ki badi difficulties tak, aapne humesha mera haath thama hai. Aapke bharose ne hi mujhe aage badhna sikhaya.</p>
+                        <span class="expand-hint">Tap to enlarge</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="swiper-slide">
+                <div class="card-image-wrapper">
+                    <img src="WhatsApp Image 2026-06-21 at 4.21.02 PM.jpeg" alt="Finale Selfie">
+                </div>
+                <div class="content">
+                    <div class="text-box">
+                        <h2>Mujhe Garv Hai.</h2>
+                        <div class="gold-line"></div>
+                        <p>Aap jaisa papa paana meri khushkismati hai. Mujhe bahut garv hai ki main aapka beta hoon.</p>
+                        <p class="signature">Happy Father's Day.<br>— Sutej</p>
+                        <span class="expand-hint">Tap to enlarge</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="music-player">
+        <button id="play-pause-btn" class="play-btn">
+            <svg id="play-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+            <svg id="pause-icon" viewBox="0 0 24 24" fill="currentColor" style="display: none;"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>
+        </button>
+        <div class="track-info">
+            <span class="track-name">Papa Meri Jaan</span>
+            <div class="progress-bar">
+                <div class="progress" id="progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="text-modal" id="text-modal">
+        <button class="modal-close" id="modal-close">&times;</button>
+        <div class="modal-content" id="modal-content">
+            </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
